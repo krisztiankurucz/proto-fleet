@@ -2,9 +2,9 @@
   "version": "nightly-20261216-233e68961bae",
   "tag": "nightly-20261216-233e68961bae",
   "commit": "233e68961baefc33dae36ab774e580c0078b6376",
-  "build_date": "2026-12-16T00:03:58Z",
-  "run_id": "49679803615",
-  "run_number": "172",
+  "build_date": "2026-12-16T15:07:57Z",
+  "run_id": "49828481853",
+  "run_number": "173",
   "run_attempt": "1",
   "release_url": "https://github.com/krisztiankurucz/proto-fleet/releases/tag/nightly-20261216-233e68961bae"
 }
