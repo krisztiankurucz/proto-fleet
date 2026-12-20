@@ -1,10 +1,10 @@
 {
-  "version": "nightly-20261219-233e68961bae",
-  "tag": "nightly-20261219-233e68961bae",
+  "version": "nightly-20261220-233e68961bae",
+  "tag": "nightly-20261220-233e68961bae",
   "commit": "233e68961baefc33dae36ab774e580c0078b6376",
-  "build_date": "2026-12-19T09:53:34Z",
-  "run_id": "50473091093",
-  "run_number": "176",
+  "build_date": "2026-12-20T09:57:05Z",
+  "run_id": "50610350045",
+  "run_number": "177",
   "run_attempt": "1",
-  "release_url": "https://github.com/krisztiankurucz/proto-fleet/releases/tag/nightly-20261219-233e68961bae"
+  "release_url": "https://github.com/krisztiankurucz/proto-fleet/releases/tag/nightly-20261220-233e68961bae"
 }
